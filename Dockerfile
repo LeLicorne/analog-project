@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ── Étape 1 : construction ────────────────────────────────────────────────────────────────────────────────────────
-FROM oven/bun:1.4 AS build
+FROM oven/bun:1.5 AS build
 WORKDIR /app
 
 # Dépendances d'abord : cette couche n'est reconstruite que si package.json ou bun.lock changent.
